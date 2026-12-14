@@ -5,7 +5,7 @@ Lightweight Python CLI tool to verify `.env` files against `.env.example` and sc
 ## Installation
 
 ```bash
-pip install envguard-cli
+pip install envsentinel-cli
 ```
 
 ## Usage
